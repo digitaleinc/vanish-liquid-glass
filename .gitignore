@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Large rendered & reference media
+renders/
+reference/
+output.mp4
+*.mp4
+*.mov
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+*.iml
+.env

@@ -1,0 +1,181 @@
+{
+  "type": "object",
+  "properties": {
+    "brand": {
+      "type": "string"
+    },
+    "width": {
+      "type": "integer"
+    },
+    "height": {
+      "type": "integer"
+    },
+    "fps": {
+      "type": "integer"
+    },
+    "transition": {
+      "type": "number"
+    },
+    "audio": {
+      "type": "string"
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "duration": {
+            "type": "number"
+          },
+          "background": {
+            "type": "string"
+          },
+          "background_start": {
+            "type": "number"
+          },
+          "panel": {
+            "type": "object",
+            "properties": {
+              "cx": {
+                "type": "number"
+              },
+              "cy": {
+                "type": "number"
+              },
+              "width": {
+                "type": "number"
+              },
+              "height": {
+                "type": "number"
+              },
+              "radius": {
+                "type": "number"
+              },
+              "blur": {
+                "type": "number"
+              },
+              "refraction": {
+                "type": "number"
+              },
+              "tint": {
+                "type": "string"
+              },
+              "tint_opacity": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "cx",
+              "cy",
+              "width",
+              "height",
+              "radius",
+              "blur",
+              "refraction",
+              "tint",
+              "tint_opacity"
+            ],
+            "additionalProperties": false
+          },
+          "elements": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "text",
+                    "route",
+                    "pin",
+                    "progress",
+                    "line"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                },
+                "x": {
+                  "type": "number"
+                },
+                "y": {
+                  "type": "number"
+                },
+                "width": {
+                  "type": "number"
+                },
+                "height": {
+                  "type": "number"
+                },
+                "size": {
+                  "type": "number"
+                },
+                "color": {
+                  "type": "string"
+                },
+                "align": {
+                  "type": "string",
+                  "enum": [
+                    "left",
+                    "center",
+                    "right"
+                  ]
+                },
+                "bold": {
+                  "type": "boolean"
+                },
+                "delay": {
+                  "type": "number"
+                },
+                "weight": {
+                  "type": "number"
+                },
+                "tracking": {
+                  "type": "number"
+                },
+                "leading": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "type",
+                "text",
+                "x",
+                "y",
+                "width",
+                "height",
+                "size",
+                "color",
+                "align",
+                "bold",
+                "delay",
+                "weight",
+                "tracking",
+                "leading"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "duration",
+          "background",
+          "background_start",
+          "panel",
+          "elements"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "brand",
+    "width",
+    "height",
+    "fps",
+    "transition",
+    "audio",
+    "scenes"
+  ],
+  "additionalProperties": false
+}

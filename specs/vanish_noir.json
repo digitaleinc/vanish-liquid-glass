@@ -1,0 +1,255 @@
+{
+  "brand": "VANISH",
+  "width": 1920,
+  "height": 1080,
+  "fps": 60,
+  "transition": 1.05,
+  "audio": "",
+  "scenes": [
+    {
+      "duration": 4.5,
+      "background": "velvet",
+      "panel": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "width": 0.61,
+        "height": 0.57,
+        "radius": 0.05,
+        "blur": 18,
+        "refraction": 1.15,
+        "tint": "#14161D",
+        "tint_opacity": 0.25
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "VANISH     /     REAL-WORLD HIDE & SEEK",
+          "x": 0.085,
+          "y": 0.105,
+          "size": 0.017,
+          "width": 0.82,
+          "height": 0.055,
+          "weight": 500,
+          "tracking": 0.16,
+          "leading": 1.04,
+          "color": "#AEB1BA",
+          "delay": 0.36
+        },
+        {
+          "type": "text",
+          "text": "Go out.\nGet lost.",
+          "x": 0.08,
+          "y": 0.235,
+          "size": 0.096,
+          "width": 0.82,
+          "height": 0.48,
+          "weight": 580,
+          "tracking": -0.025,
+          "leading": 1.04,
+          "color": "#F5F5F7",
+          "delay": 0.49
+        },
+        {
+          "type": "text",
+          "text": "Your city. Your friends. Your next adventure.",
+          "x": 0.085,
+          "y": 0.815,
+          "size": 0.024,
+          "width": 0.82,
+          "height": 0.09,
+          "weight": 400,
+          "tracking": -0.005,
+          "leading": 1.04,
+          "color": "#B7BBC5",
+          "delay": 0.73
+        }
+      ]
+    },
+    {
+      "duration": 4.5,
+      "background": "velvet",
+      "panel": {
+        "cx": 0.49,
+        "cy": 0.5,
+        "width": 0.57,
+        "height": 0.61,
+        "radius": 0.05,
+        "blur": 18,
+        "refraction": 1.15,
+        "tint": "#14161D",
+        "tint_opacity": 0.25
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "01     /     THE HIDERS",
+          "x": 0.085,
+          "y": 0.11,
+          "size": 0.017,
+          "width": 0.82,
+          "height": 0.055,
+          "weight": 500,
+          "tracking": 0.16,
+          "leading": 1.04,
+          "color": "#BFB4DF",
+          "delay": 0.36
+        },
+        {
+          "type": "text",
+          "text": "Hide in\nplain sight.",
+          "x": 0.08,
+          "y": 0.24,
+          "size": 0.093,
+          "width": 0.82,
+          "height": 0.48,
+          "weight": 580,
+          "tracking": -0.025,
+          "leading": 1.04,
+          "color": "#F5F5F7",
+          "delay": 0.47
+        },
+        {
+          "type": "line",
+          "x": 0.085,
+          "y": 0.785,
+          "width": 0.83,
+          "height": 0.01,
+          "color": "#444650",
+          "delay": 0.68
+        },
+        {
+          "type": "text",
+          "text": "Find your spot. Keep them guessing.",
+          "x": 0.085,
+          "y": 0.845,
+          "size": 0.023,
+          "width": 0.82,
+          "height": 0.075,
+          "weight": 400,
+          "tracking": -0.005,
+          "leading": 1.04,
+          "color": "#B7BBC5",
+          "delay": 0.76
+        }
+      ]
+    },
+    {
+      "duration": 5.0,
+      "background": "velvet",
+      "panel": {
+        "cx": 0.51,
+        "cy": 0.5,
+        "width": 0.65,
+        "height": 0.55,
+        "radius": 0.05,
+        "blur": 18,
+        "refraction": 1.15,
+        "tint": "#14161D",
+        "tint_opacity": 0.25
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "02     /     THE SEEKERS",
+          "x": 0.085,
+          "y": 0.105,
+          "size": 0.017,
+          "width": 0.82,
+          "height": 0.055,
+          "weight": 500,
+          "tracking": 0.16,
+          "leading": 1.04,
+          "color": "#B4CFD2",
+          "delay": 0.36
+        },
+        {
+          "type": "text",
+          "text": "Every clue.\nA little closer.",
+          "x": 0.08,
+          "y": 0.245,
+          "size": 0.081,
+          "width": 0.82,
+          "height": 0.41,
+          "weight": 580,
+          "tracking": -0.025,
+          "leading": 1.04,
+          "color": "#F5F5F7",
+          "delay": 0.48
+        },
+        {
+          "type": "text",
+          "text": "Ask questions. Explore. Find your friends.",
+          "x": 0.085,
+          "y": 0.79,
+          "size": 0.023,
+          "width": 0.82,
+          "height": 0.1,
+          "weight": 400,
+          "tracking": -0.005,
+          "leading": 1.04,
+          "color": "#B7BBC5",
+          "delay": 0.73
+        }
+      ]
+    },
+    {
+      "duration": 4.5,
+      "background": "velvet",
+      "panel": {
+        "cx": 0.5,
+        "cy": 0.5,
+        "width": 0.65,
+        "height": 0.49,
+        "radius": 0.05,
+        "blur": 18,
+        "refraction": 1.15,
+        "tint": "#14161D",
+        "tint_opacity": 0.25
+      },
+      "elements": [
+        {
+          "type": "text",
+          "text": "HIDE. SEEK. REPEAT.",
+          "x": 0.085,
+          "y": 0.12,
+          "size": 0.017,
+          "width": 0.82,
+          "height": 0.055,
+          "weight": 500,
+          "tracking": 0.16,
+          "leading": 1.04,
+          "color": "#AEB1BA",
+          "delay": 0.36
+        },
+        {
+          "type": "text",
+          "text": "VANISH",
+          "x": 0.073,
+          "y": 0.3,
+          "size": 0.162,
+          "width": 0.82,
+          "height": 0.36,
+          "weight": 610,
+          "tracking": -0.055,
+          "leading": 1.04,
+          "color": "#F5F5F7",
+          "delay": 0.48
+        },
+        {
+          "type": "text",
+          "text": "Turn your city into the game board.",
+          "x": 0.085,
+          "y": 0.79,
+          "size": 0.026,
+          "width": 0.82,
+          "height": 0.12,
+          "weight": 400,
+          "tracking": -0.01,
+          "leading": 1.04,
+          "color": "#C6C8D0",
+          "delay": 0.74
+        }
+      ]
+    }
+  ]
+}
